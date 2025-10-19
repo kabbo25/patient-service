@@ -1,0 +1,13 @@
+### Post request to create new patient
+POST http://localhost:4000/patients
+Content-Type: application/json
+
+{
+  "name": "kabbo ghosh",
+  "email": "kabbophygmail.com",
+  "address": "177 Mohakhali dohs",
+  "dateOfBirth": "1997-11-26",
+  "registeredDate": "2025-15-19"
+}
+
+###
