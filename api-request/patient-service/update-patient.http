@@ -1,0 +1,11 @@
+### Put request to update new patient
+PUT http://localhost:4000/patients/f6fd3189-32de-47a9-a075-37b8e0c3ce07
+Content-Type: application/json
+
+{
+  "name": "kabbo ghosh",
+  "email": "kabbophy2@gmail.com",
+  "address": "177 Mohakhali dohs",
+  "dateOfBirth": "1997-11-26"
+}
+
